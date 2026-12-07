@@ -1214,9 +1214,14 @@ Instructions:
   // Proxy upstream School Admin Dashboard on Render at https://school-admin-dashboard-diak.onrender.com under /admin/
   const { createProxyMiddleware } = await import('http-proxy-middleware');
 
-  // 1. Redirect exact /admin (no trailing slash) to /admin/ with 301
-  app.get('/admin', (req, res) => {
-    res.redirect(301, '/admin/');
+  // 1. Exact URL redirect check (only redirect when pathname is strictly '/admin' without trailing slash)
+  app.use('/admin', (req, res, next) => {
+    const pathname = req.originalUrl.split('?')[0];
+    if (pathname === '/admin') {
+      const qs = req.originalUrl.includes('?') ? req.originalUrl.substring(req.originalUrl.indexOf('?')) : '';
+      return res.redirect(301, '/admin/' + qs);
+    }
+    next();
   });
 
   // 2. Proxy middleware for /admin and /admin/*
