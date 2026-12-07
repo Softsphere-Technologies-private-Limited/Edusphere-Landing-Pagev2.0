@@ -14,11 +14,11 @@ html {
 
 body {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  background-color: #F8FAFC;
-  color: #0F172A;
+  background-color: #0F172A;
+  color: #F8FAFC;
   overflow-x: hidden;
   selection-background-color: #00C896;
-  selection-color: #FFFFFF;
+  selection-color: #0F172A;
 }
 
 h1, h2, h3, .font-display {
@@ -32,34 +32,33 @@ h1, h2, h3, .font-display {
 
 /* Bold Typography Outline Stroke Effect */
 .text-stroke-emerald {
-  -webkit-text-stroke: 1.5px #00875A;
+  -webkit-text-stroke: 1.5px #00C896;
   color: transparent;
 }
 
 .text-stroke-white {
-  -webkit-text-stroke: 1.5px rgba(15, 23, 42, 0.2);
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.4);
   color: transparent;
 }
 
 .text-stroke-thick {
-  -webkit-text-stroke: 2px #00875A;
+  -webkit-text-stroke: 2px #00C896;
   color: transparent;
 }
 
-/* Glassmorphism helper utilities - Light Theme */
+/* Glassmorphism helper utilities */
 .glass-panel {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(15, 23, 42, 0.75);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(0, 135, 90, 0.15);
-  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 200, 150, 0.2);
 }
 
 .glass-panel-light {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 135, 90, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .glass-card-hover {
@@ -67,20 +66,20 @@ h1, h2, h3, .font-display {
 }
 
 .glass-card-hover:hover {
-  border-color: rgba(0, 135, 90, 0.4);
-  box-shadow: 0 20px 40px -10px rgba(0, 135, 90, 0.15);
+  border-color: rgba(0, 200, 150, 0.5);
+  box-shadow: 0 12px 32px -8px rgba(0, 200, 150, 0.3);
   transform: translateY(-4px);
 }
 
 /* Gradient Text Mask */
 .text-gradient-emerald {
-  background: linear-gradient(135deg, #00875A 0%, #00C896 60%, #0284C7 100%);
+  background: linear-gradient(135deg, #00C896 0%, #00875A 60%, #38BDF8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #D97706 0%, #F59E0B 50%, #059669 100%);
+  background: linear-gradient(135deg, #F59E0B 0%, #FCD34D 50%, #10B981 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -95,31 +94,31 @@ h1, h2, h3, .font-display {
   letter-spacing: 0.15em;
   text-transform: uppercase;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 20px rgba(0, 135, 90, 0.3);
+  box-shadow: 0 0 20px rgba(0, 135, 90, 0.4);
 }
 
 .btn-pill-emerald:hover {
-  background-color: #006b47;
-  box-shadow: 0 6px 25px rgba(0, 135, 90, 0.45);
+  background-color: #00C896;
+  box-shadow: 0 0 30px rgba(0, 200, 150, 0.6);
   transform: translateY(-2px);
 }
 
 /* Glowing Elements */
 .glow-emerald {
-  box-shadow: 0 0 35px rgba(0, 135, 90, 0.15);
+  box-shadow: 0 0 35px rgba(0, 200, 150, 0.35);
 }
 
 .glow-emerald-lg {
-  box-shadow: 0 0 60px rgba(0, 135, 90, 0.2);
+  box-shadow: 0 0 60px rgba(0, 200, 150, 0.45);
 }
 
 /* Magnet Button Pulse */
 @keyframes pulseGlow {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(0, 135, 90, 0.3), 0 0 40px rgba(0, 200, 150, 0.1);
+    box-shadow: 0 0 20px rgba(0, 200, 150, 0.4), 0 0 40px rgba(0, 135, 90, 0.2);
   }
   50% {
-    box-shadow: 0 0 35px rgba(0, 135, 90, 0.5), 0 0 60px rgba(0, 200, 150, 0.25);
+    box-shadow: 0 0 35px rgba(0, 200, 150, 0.7), 0 0 60px rgba(0, 135, 90, 0.4);
   }
 }
 
@@ -133,18 +132,20 @@ h1, h2, h3, .font-display {
 }
 
 ::-webkit-scrollbar-track {
-  background: #F1F5F9;
+  background: #090D16;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #CBD5E1;
+  background: #1E293B;
   border-radius: 4px;
+  border: 1px solid rgba(0, 200, 150, 0.2);
 }
 
 ::-webkit-scrollbar-thumb:hover {
   background: #00875A;
 }
 
+/* SVG Stroke Draw Animation keyframe helper */
 @keyframes drawStroke {
   to {
     stroke-dashoffset: 0;

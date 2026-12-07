@@ -175,34 +175,34 @@ export const ScrollModules: React.FC = () => {
   const isHighChaos = chaosLevel > 50;
 
   return (
-    <section id="modules" className="py-20 sm:py-28 bg-slate-50 relative overflow-hidden" ref={sectionRef}>
+    <section id="modules" className="py-20 sm:py-28 bg-slate-950 relative overflow-hidden" ref={sectionRef}>
       {/* Background ambient lighting */}
       <div
         className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full blur-[160px] pointer-events-none transition-colors duration-700 ${
-          isHighChaos ? 'bg-red-500/5' : 'bg-emerald-500/10'
+          isHighChaos ? 'bg-red-500/10' : 'bg-emerald-500/15'
         }`}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Scene Indicator & Tagline */}
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-mono-code uppercase tracking-[0.25em] text-[#00875A] mb-4 shadow-sm">
-            <span className="w-2 h-2 rounded-full bg-[#00875A] animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-mono-code uppercase tracking-[0.25em] text-emerald-400 mb-4 shadow-inner">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             SCHOOL CHAOS
           </div>
 
           {/* Main Headline as requested */}
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-950 tracking-tight font-display mb-4 leading-tight">
+          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight font-display mb-4 leading-tight">
             Running a School <br className="hidden sm:inline" />
-            <span className={isHighChaos ? 'text-red-600 drop-shadow-[0_0_20px_rgba(220,38,38,0.2)]' : 'text-[#00875A]'}>
+            <span className={isHighChaos ? 'text-red-400 drop-shadow-[0_0_20px_rgba(248,113,113,0.3)]' : 'text-emerald-400'}>
               Shouldn't Feel Like Managing Chaos.
             </span>
           </h2>
 
           {/* Supporting Copy as requested */}
-          <p className="text-slate-700 text-base sm:text-xl font-medium max-w-xl mx-auto leading-relaxed">
+          <p className="text-slate-300 text-base sm:text-xl font-medium max-w-xl mx-auto leading-relaxed">
             Every department works. <br />
-            <span className="text-slate-500 font-normal">But nothing works together.</span>
+            <span className="text-slate-400 font-normal">But nothing works together.</span>
           </p>
         </div>
 

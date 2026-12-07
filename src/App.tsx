@@ -157,7 +157,7 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen bg-slate-50 text-slate-900 selection:bg-emerald-500 selection:text-white">
+    <div className="relative min-h-screen bg-slate-950 text-slate-100 selection:bg-emerald-400 selection:text-slate-950">
       {/* Custom Mouse Follower */}
       <CustomCursor />
 

@@ -260,37 +260,37 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenDemoModal }) => 
   };
 
   return (
-    <section className="relative min-h-screen pt-28 pb-20 overflow-hidden flex flex-col justify-center bg-gradient-to-b from-slate-50 via-white to-slate-100">
+    <section className="relative min-h-screen pt-28 pb-20 overflow-hidden flex flex-col justify-center bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
       {/* Three.js 3D Background Canvas Container */}
       <div
         ref={mountRef}
-        className="absolute inset-0 pointer-events-none z-0 opacity-40"
+        className="absolute inset-0 pointer-events-none z-0 opacity-80"
         aria-hidden="true"
       />
 
       {/* Decorative Ambient Radial Glow */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-emerald-500/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute top-1/3 left-1/4 w-[400px] h-[400px] bg-teal-400/5 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-emerald-500/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/4 w-[400px] h-[400px] bg-teal-400/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" ref={heroTextRef}>
         {/* Top Floating Badge Eyebrow */}
-        <div className="hero-badge inline-flex items-center gap-2.5 px-5 py-2 mb-6 glass-panel rounded-full border border-teal-500/30 text-[#00875A] text-xs sm:text-sm font-bold font-mono-code tracking-[0.25em] uppercase shadow-lg shadow-teal-500/5">
-          <Sparkles className="w-4 h-4 text-emerald-600 animate-pulse" />
+        <div className="hero-badge inline-flex items-center gap-2.5 px-5 py-2 mb-6 glass-panel rounded-full border border-teal-500/30 text-[#00C896] text-xs sm:text-sm font-bold font-mono-code tracking-[0.25em] uppercase shadow-lg shadow-teal-500/10">
+          <Sparkles className="w-4 h-4 text-emerald-400 animate-pulse" />
           <span>BHARAT'S NEXT GENERATION PLATFORM</span>
         </div>
 
         {/* Hero Title with High Impact Bold Typography & Outline Effect */}
-        <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[92px] font-black tracking-tighter text-slate-950 mb-8 leading-[0.88] max-w-5xl mx-auto font-display uppercase">
+        <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-[92px] font-black tracking-tighter text-white mb-8 leading-[0.88] max-w-5xl mx-auto font-display uppercase">
           <span className="hero-title-line block">
             SMART <span className="text-stroke-emerald">SCHOOL</span>
           </span>
-          <span className="hero-title-line block mt-1 text-slate-900">
+          <span className="hero-title-line block mt-1 text-slate-100">
             ECOSYSTEM.
           </span>
         </h1>
 
         {/* Hero Subtitle */}
-        <p className="hero-description text-base sm:text-lg md:text-xl text-slate-600 max-w-2xl mx-auto font-normal mb-10 leading-relaxed">
+        <p className="hero-description text-base sm:text-lg md:text-xl text-slate-400 max-w-2xl mx-auto font-normal mb-10 leading-relaxed">
           A unified Platform designed for the scale of Bharath's education. Seamlessly integrate admissions, payments, and an AI-powered interface.
         </p>
 

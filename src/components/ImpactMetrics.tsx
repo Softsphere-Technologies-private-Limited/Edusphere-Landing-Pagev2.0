@@ -59,35 +59,35 @@ const AnimatedCounterCard: React.FC<MetricCardProps> = ({
       : Math.floor(currentValue).toLocaleString('en-IN');
 
   return (
-    <div className="relative group glass-panel p-6 sm:p-8 rounded-3xl border border-slate-200 hover:border-emerald-500/40 transition-all duration-500 overflow-hidden glass-card-hover bg-white shadow-sm">
+    <div className="relative group glass-panel p-6 sm:p-8 rounded-3xl border border-slate-800 hover:border-emerald-500/40 transition-all duration-500 overflow-hidden glass-card-hover">
       {/* Background Accent Gradient Glow */}
       <div
-        className="absolute -top-12 -right-12 w-32 h-32 rounded-full blur-3xl opacity-10 group-hover:opacity-30 transition-opacity pointer-events-none"
+        className="absolute -top-12 -right-12 w-32 h-32 rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition-opacity pointer-events-none"
         style={{ backgroundColor: accentColor }}
       />
 
       <div className="flex items-center justify-between mb-6">
         <div
-          className="p-3.5 rounded-2xl flex items-center justify-center text-white shadow-md"
-          style={{ backgroundColor: `${accentColor}20`, color: accentColor }}
+          className="p-3.5 rounded-2xl flex items-center justify-center text-white shadow-lg"
+          style={{ backgroundColor: `${accentColor}25`, color: accentColor }}
         >
           {icon}
         </div>
 
-        <span className="inline-flex items-center gap-1 text-[11px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 border border-slate-200">
-          <TrendingUp className="w-3 h-3 text-emerald-600" />
+        <span className="inline-flex items-center gap-1 text-[11px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+          <TrendingUp className="w-3 h-3 text-emerald-400" />
           Verified Stat
         </span>
       </div>
 
-      <div className="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-slate-950 mb-3 tracking-tighter">
+      <div className="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-3 tracking-tighter">
         <span style={{ color: accentColor }}>{prefix}</span>
         <span>{formattedValue}</span>
         <span style={{ color: accentColor }}>{suffix}</span>
       </div>
 
-      <h3 className="text-base font-bold text-slate-900 mb-1">{label}</h3>
-      <p className="text-xs text-slate-600 leading-relaxed">{description}</p>
+      <h3 className="text-base font-bold text-slate-100 mb-1">{label}</h3>
+      <p className="text-xs text-slate-400 leading-relaxed">{description}</p>
     </div>
   );
 };
@@ -120,7 +120,7 @@ export const ImpactMetrics: React.FC = () => {
       suffix: '+',
       description: 'Budget, CBSE, ICSE & State Board Schools running on EduSphere.',
       icon: <Building2 className="w-6 h-6" />,
-      accentColor: '#00875A',
+      accentColor: '#00C896',
     },
     {
       label: 'Enrolled Active Students',
@@ -128,7 +128,7 @@ export const ImpactMetrics: React.FC = () => {
       suffix: '+',
       description: 'Students tracking attendance, report cards, and digital learning.',
       icon: <Users className="w-6 h-6" />,
-      accentColor: '#0284C7',
+      accentColor: '#38BDF8',
     },
     {
       label: 'Uptime & Data Security SLA',
@@ -137,7 +137,7 @@ export const ImpactMetrics: React.FC = () => {
       decimals: 1,
       description: 'Hosted on multi-region AWS cloud infrastructure with automated backups.',
       icon: <ShieldCheck className="w-6 h-6" />,
-      accentColor: '#059669',
+      accentColor: '#10B981',
     },
     {
       label: 'Platform User Rating',
@@ -146,24 +146,24 @@ export const ImpactMetrics: React.FC = () => {
       decimals: 1,
       description: 'Based on 1,200+ verified school management & teacher reviews.',
       icon: <Star className="w-6 h-6" />,
-      accentColor: '#D97706',
+      accentColor: '#EAB308',
     },
   ];
 
   return (
-    <section id="impact" className="py-24 bg-white relative overflow-hidden" ref={sectionRef}>
+    <section id="impact" className="py-24 bg-slate-950 relative overflow-hidden" ref={sectionRef}>
       {/* Subtle Background Mesh */}
-      <div className="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:24px_24px] opacity-60" />
+      <div className="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px] opacity-20" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-[#00875A] font-mono-code text-xs sm:text-sm tracking-[0.3em] uppercase font-bold mb-3 block">
+          <div className="text-[#00C896] font-mono-code text-xs sm:text-sm tracking-[0.3em] uppercase font-bold mb-3 block">
             PROVEN QUANTIFIABLE IMPACT
           </div>
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-950 tracking-tighter font-display mb-4 uppercase">
+          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tighter font-display mb-4 uppercase">
             MEASURED AT <span className="text-stroke-emerald">NATIONWIDE SCALE</span>
           </h2>
-          <p className="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Empowering school management, teachers, parents, and students with real-time intelligence and zero administrative friction.
           </p>
         </div>
